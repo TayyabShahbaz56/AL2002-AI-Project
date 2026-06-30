@@ -1,0 +1,81 @@
+room_id,room_name,capacity,occupied,empty_seats,domains,batches,faculty_assigned,faculty_count
+1,Room-01,31,31,0,Business Analytics,20,None,0
+2,Room-02,33,33,0,"Electrical Engineering, Artificial Intelligence",22,None,0
+3,Room-03,31,31,0,Business Analytics,20,None,0
+4,Room-04,32,32,0,Electrical Engineering,20,None,0
+5,Room-05,32,32,0,Electrical Engineering,20,None,0
+6,Room-06,30,30,0,"Artificial Intelligence, Electrical Engineering","21, 23",None,0
+7,Room-07,31,31,0,"Business Analytics, Artificial Intelligence","20, 21",None,0
+8,Room-08,31,31,0,Software Engineering,21,None,0
+9,Room-09,35,35,0,Software Engineering,20,"Prof_SO_34, Prof_SO_32",2
+10,Room-10,25,25,0,Electrical Engineering,21,None,0
+11,Room-11,30,30,0,Business Analytics,23,None,0
+12,Room-12,35,35,0,Software Engineering,20,"Prof_SO_37, Prof_SO_29",2
+13,Room-13,33,33,0,Business Analytics,21,Prof_BU_27,1
+14,Room-14,31,31,0,Software Engineering,21,None,0
+15,Room-15,35,35,0,Software Engineering,20,"Prof_SO_38, Prof_SO_35",2
+16,Room-16,34,34,0,Computer Science,19,"Prof_CO_02, Prof_CO_01",2
+17,Room-17,35,35,0,"Software Engineering, Computer Science","20, 23","Prof_SO_33, Prof_CO_05, Prof_SO_39",3
+18,Room-18,31,31,0,Software Engineering,21,None,0
+19,Room-19,33,33,0,Business Analytics,21,None,0
+20,Room-20,25,25,0,Electrical Engineering,21,None,0
+21,Room-21,31,31,0,"Software Engineering, Artificial Intelligence",21,None,0
+22,Room-22,34,34,0,Computer Science,19,"Prof_CO_03, Prof_CO_07",2
+23,Room-23,32,32,0,"Electrical Engineering, Artificial Intelligence, Computer Science","20, 23",None,0
+24,Room-24,32,32,0,Software Engineering,23,"Prof_SO_40, Prof_SO_30",2
+25,Room-25,33,33,0,Business Analytics,21,None,0
+26,Room-26,33,33,0,"Business Analytics, Artificial Intelligence","21, 22",None,0
+27,Room-27,34,31,3,"Computer Science, Electrical Engineering","19, 21, 23","Prof_CO_04, Prof_CO_09",2
+28,Room-28,35,35,0,Business Analytics,22,"Prof_BU_28, Prof_BU_20",2
+29,Room-29,32,32,0,Software Engineering,23,"Prof_SO_31, Prof_SO_36",2
+30,Room-30,25,25,0,Computer Science,20,None,0
+31,Room-31,32,32,0,Software Engineering,23,None,0
+32,Room-32,32,32,0,"Software Engineering, Computer Science","20, 23",None,0
+33,Room-33,32,32,0,Business Analytics,19,None,0
+34,Room-34,34,34,0,Artificial Intelligence,19,"Prof_AR_16, Prof_AR_15",2
+35,Room-35,33,33,0,Electrical Engineering,19,None,0
+36,Room-36,33,33,0,Electrical Engineering,19,None,0
+37,Room-37,30,30,0,Business Analytics,23,None,0
+38,Room-38,35,35,0,Business Analytics,22,"Prof_BU_24, Prof_BU_25",2
+39,Room-39,33,33,0,Electrical Engineering,19,None,0
+40,Room-40,25,25,0,Computer Science,20,None,0
+41,Room-41,32,32,0,Business Analytics,19,None,0
+42,Room-42,31,31,0,Computer Science,22,None,0
+43,Room-43,32,32,0,Business Analytics,19,None,0
+44,Room-44,32,32,0,"Business Analytics, Artificial Intelligence","19, 20",None,0
+45,Room-45,33,33,0,"Electrical Engineering, Artificial Intelligence, Computer Science","19, 22, 23",Prof_CO_11,1
+46,Room-46,30,30,0,Business Analytics,23,None,0
+47,Room-47,34,34,0,Artificial Intelligence,19,"Prof_AR_18, Prof_AR_17",2
+48,Room-48,31,31,0,Computer Science,22,None,0
+49,Room-49,35,35,0,Business Analytics,22,"Prof_BU_21, Prof_BU_22",2
+50,Room-50,25,25,0,Computer Science,"20, 23",None,0
+51,Room-51,31,31,0,Computer Science,22,None,0
+52,Room-52,30,24,6,"Business Analytics, Artificial Intelligence","21, 23",None,0
+53,Room-53,32,32,0,Software Engineering,22,None,0
+54,Room-54,34,34,0,Artificial Intelligence,19,"Prof_AR_12, Prof_AR_13",2
+55,Room-55,34,34,0,Artificial Intelligence,"19, 21",Prof_AR_19,1
+56,Room-56,34,34,0,Electrical Engineering,22,None,0
+57,Room-57,35,35,0,"Business Analytics, Computer Science","22, 23","Prof_BU_23, Prof_CO_08, Prof_BU_26",3
+58,Room-58,33,33,0,Computer Science,21,None,0
+59,Room-59,32,32,0,Software Engineering,22,None,0
+60,Room-60,25,25,0,Software Engineering,19,None,0
+61,Room-61,31,31,0,"Computer Science, Software Engineering","19, 22",None,0
+62,Room-62,31,31,0,Artificial Intelligence,23,None,0
+63,Room-63,32,32,0,Software Engineering,22,None,0
+64,Room-64,31,31,0,Artificial Intelligence,23,None,0
+65,Room-65,33,33,0,Computer Science,21,None,0
+66,Room-66,34,34,0,Electrical Engineering,22,None,0
+67,Room-67,31,31,0,Artificial Intelligence,23,None,0
+68,Room-68,33,33,0,Computer Science,21,None,0
+69,Room-69,34,34,0,Electrical Engineering,22,None,0
+70,Room-70,25,25,0,Software Engineering,19,None,0
+71,Room-71,35,35,0,Electrical Engineering,23,"Prof_EL_41, Prof_EL_45",2
+72,Room-72,35,35,0,Electrical Engineering,23,"Prof_EL_47, Prof_EL_46",2
+73,Room-73,32,32,0,"Software Engineering, Artificial Intelligence","20, 22",None,0
+74,Room-74,32,32,0,Business Analytics,20,None,0
+75,Room-75,33,33,0,"Computer Science, Artificial Intelligence","21, 22",None,0
+76,Room-76,35,35,0,Electrical Engineering,23,"Prof_EL_48, Prof_EL_43",2
+77,Room-77,35,35,0,"Electrical Engineering, Artificial Intelligence","20, 23","Prof_EL_44, Prof_AR_14, Prof_EL_42",3
+78,Room-78,35,35,0,Computer Science,19,"Prof_CO_10, Prof_CO_06",2
+79,Room-79,33,33,0,Electrical Engineering,20,None,0
+80,Room-80,25,25,0,"Software Engineering, Computer Science","19, 23",None,0

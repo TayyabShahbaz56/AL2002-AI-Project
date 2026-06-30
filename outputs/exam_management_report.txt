@@ -1,0 +1,520 @@
+================================================================================
+AUTOMATED EXAM MANAGEMENT SYSTEM - FINAL REPORT
+================================================================================
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Total Students: 2544
+Total Rooms Used: 80 / 80
+Total Room Capacity: 2553
+Total Faculty Assigned: 48
+Average Students per Room: 31.8
+
+K-MEANS CLUSTERING SUMMARY
+----------------------------------------
+Number of Clusters: 25
+Cluster Size Range: 84 - 129
+Average Cluster Size: 101.8
+
+DOMAIN DISTRIBUTION
+----------------------------------------
+  Software Engineering: 524 students (20.6%)
+  Business Analytics: 521 students (20.5%)
+  Electrical Engineering: 519 students (20.4%)
+  Computer Science: 490 students (19.3%)
+  Artificial Intelligence: 490 students (19.3%)
+
+BATCH DISTRIBUTION
+----------------------------------------
+  Batch 19: 520 students (20.4%)
+  Batch 20: 520 students (20.4%)
+  Batch 21: 489 students (19.2%)
+  Batch 22: 520 students (20.4%)
+  Batch 23: 495 students (19.5%)
+
+ROOM-WISE SEATING PLAN
+----------------------------------------
+
+Room 1 (Room-01)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Business Analytics
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 2 (Room-02)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Electrical Engineering, Artificial Intelligence
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 3 (Room-03)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Business Analytics
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 4 (Room-04)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 5 (Room-05)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 6 (Room-06)
+  Capacity: 30 | Occupied: 30 | Empty: 0
+  Domains: Artificial Intelligence, Electrical Engineering
+  Batches: 21, 23
+  Faculty: NONE ASSIGNED
+
+Room 7 (Room-07)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Business Analytics, Artificial Intelligence
+  Batches: 20, 21
+  Faculty: NONE ASSIGNED
+
+Room 8 (Room-08)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Software Engineering
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 9 (Room-09)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Software Engineering
+  Batches: 20
+  Faculty: Prof_SO_34 (Software Engineering, Primary), Prof_SO_32 (Software Engineering, Assistant)
+
+Room 10 (Room-10)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 11 (Room-11)
+  Capacity: 30 | Occupied: 30 | Empty: 0
+  Domains: Business Analytics
+  Batches: 23
+  Faculty: NONE ASSIGNED
+
+Room 12 (Room-12)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Software Engineering
+  Batches: 20
+  Faculty: Prof_SO_37 (Software Engineering, Primary), Prof_SO_29 (Software Engineering, Assistant)
+
+Room 13 (Room-13)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Business Analytics
+  Batches: 21
+  Faculty: Prof_BU_27 (Business Analytics, Primary)
+
+Room 14 (Room-14)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Software Engineering
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 15 (Room-15)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Software Engineering
+  Batches: 20
+  Faculty: Prof_SO_38 (Software Engineering, Primary), Prof_SO_35 (Software Engineering, Assistant)
+
+Room 16 (Room-16)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Computer Science
+  Batches: 19
+  Faculty: Prof_CO_02 (Computer Science, Primary), Prof_CO_01 (Computer Science, Assistant)
+
+Room 17 (Room-17)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Software Engineering, Computer Science
+  Batches: 20, 23
+  Faculty: Prof_SO_33 (Software Engineering, Primary), Prof_CO_05 (Computer Science, Primary), Prof_SO_39 (Software Engineering, Assistant)
+
+Room 18 (Room-18)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Software Engineering
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 19 (Room-19)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Business Analytics
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 20 (Room-20)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 21 (Room-21)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Software Engineering, Artificial Intelligence
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 22 (Room-22)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Computer Science
+  Batches: 19
+  Faculty: Prof_CO_03 (Computer Science, Primary), Prof_CO_07 (Computer Science, Assistant)
+
+Room 23 (Room-23)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Electrical Engineering, Artificial Intelligence, Computer Science
+  Batches: 20, 23
+  Faculty: NONE ASSIGNED
+
+Room 24 (Room-24)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering
+  Batches: 23
+  Faculty: Prof_SO_40 (Software Engineering, Primary), Prof_SO_30 (Software Engineering, Assistant)
+
+Room 25 (Room-25)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Business Analytics
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 26 (Room-26)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Business Analytics, Artificial Intelligence
+  Batches: 21, 22
+  Faculty: NONE ASSIGNED
+
+Room 27 (Room-27)
+  Capacity: 34 | Occupied: 31 | Empty: 3
+  Domains: Computer Science, Electrical Engineering
+  Batches: 19, 21, 23
+  Faculty: Prof_CO_04 (Computer Science, Primary), Prof_CO_09 (Computer Science, Assistant)
+
+Room 28 (Room-28)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Business Analytics
+  Batches: 22
+  Faculty: Prof_BU_28 (Business Analytics, Primary), Prof_BU_20 (Business Analytics, Assistant)
+
+Room 29 (Room-29)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering
+  Batches: 23
+  Faculty: Prof_SO_31 (Software Engineering, Primary), Prof_SO_36 (Software Engineering, Assistant)
+
+Room 30 (Room-30)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Computer Science
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 31 (Room-31)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering
+  Batches: 23
+  Faculty: NONE ASSIGNED
+
+Room 32 (Room-32)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering, Computer Science
+  Batches: 20, 23
+  Faculty: NONE ASSIGNED
+
+Room 33 (Room-33)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Business Analytics
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 34 (Room-34)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Artificial Intelligence
+  Batches: 19
+  Faculty: Prof_AR_16 (Artificial Intelligence, Primary), Prof_AR_15 (Artificial Intelligence, Assistant)
+
+Room 35 (Room-35)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 36 (Room-36)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 37 (Room-37)
+  Capacity: 30 | Occupied: 30 | Empty: 0
+  Domains: Business Analytics
+  Batches: 23
+  Faculty: NONE ASSIGNED
+
+Room 38 (Room-38)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Business Analytics
+  Batches: 22
+  Faculty: Prof_BU_24 (Business Analytics, Primary), Prof_BU_25 (Business Analytics, Assistant)
+
+Room 39 (Room-39)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 40 (Room-40)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Computer Science
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 41 (Room-41)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Business Analytics
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 42 (Room-42)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Computer Science
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 43 (Room-43)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Business Analytics
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 44 (Room-44)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Business Analytics, Artificial Intelligence
+  Batches: 19, 20
+  Faculty: NONE ASSIGNED
+
+Room 45 (Room-45)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Electrical Engineering, Artificial Intelligence, Computer Science
+  Batches: 19, 22, 23
+  Faculty: Prof_CO_11 (Computer Science, Primary)
+
+Room 46 (Room-46)
+  Capacity: 30 | Occupied: 30 | Empty: 0
+  Domains: Business Analytics
+  Batches: 23
+  Faculty: NONE ASSIGNED
+
+Room 47 (Room-47)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Artificial Intelligence
+  Batches: 19
+  Faculty: Prof_AR_18 (Artificial Intelligence, Primary), Prof_AR_17 (Artificial Intelligence, Assistant)
+
+Room 48 (Room-48)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Computer Science
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 49 (Room-49)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Business Analytics
+  Batches: 22
+  Faculty: Prof_BU_21 (Business Analytics, Primary), Prof_BU_22 (Business Analytics, Assistant)
+
+Room 50 (Room-50)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Computer Science
+  Batches: 20, 23
+  Faculty: NONE ASSIGNED
+
+Room 51 (Room-51)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Computer Science
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 52 (Room-52)
+  Capacity: 30 | Occupied: 24 | Empty: 6
+  Domains: Business Analytics, Artificial Intelligence
+  Batches: 21, 23
+  Faculty: NONE ASSIGNED
+
+Room 53 (Room-53)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 54 (Room-54)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Artificial Intelligence
+  Batches: 19
+  Faculty: Prof_AR_12 (Artificial Intelligence, Primary), Prof_AR_13 (Artificial Intelligence, Assistant)
+
+Room 55 (Room-55)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Artificial Intelligence
+  Batches: 19, 21
+  Faculty: Prof_AR_19 (Artificial Intelligence, Primary)
+
+Room 56 (Room-56)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 57 (Room-57)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Business Analytics, Computer Science
+  Batches: 22, 23
+  Faculty: Prof_BU_23 (Business Analytics, Primary), Prof_CO_08 (Computer Science, Primary), Prof_BU_26 (Business Analytics, Assistant)
+
+Room 58 (Room-58)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Computer Science
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 59 (Room-59)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 60 (Room-60)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Software Engineering
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 61 (Room-61)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Computer Science, Software Engineering
+  Batches: 19, 22
+  Faculty: NONE ASSIGNED
+
+Room 62 (Room-62)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Artificial Intelligence
+  Batches: 23
+  Faculty: NONE ASSIGNED
+
+Room 63 (Room-63)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 64 (Room-64)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Artificial Intelligence
+  Batches: 23
+  Faculty: NONE ASSIGNED
+
+Room 65 (Room-65)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Computer Science
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 66 (Room-66)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 67 (Room-67)
+  Capacity: 31 | Occupied: 31 | Empty: 0
+  Domains: Artificial Intelligence
+  Batches: 23
+  Faculty: NONE ASSIGNED
+
+Room 68 (Room-68)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Computer Science
+  Batches: 21
+  Faculty: NONE ASSIGNED
+
+Room 69 (Room-69)
+  Capacity: 34 | Occupied: 34 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 22
+  Faculty: NONE ASSIGNED
+
+Room 70 (Room-70)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Software Engineering
+  Batches: 19
+  Faculty: NONE ASSIGNED
+
+Room 71 (Room-71)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 23
+  Faculty: Prof_EL_41 (Electrical Engineering, Primary), Prof_EL_45 (Electrical Engineering, Assistant)
+
+Room 72 (Room-72)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 23
+  Faculty: Prof_EL_47 (Electrical Engineering, Primary), Prof_EL_46 (Electrical Engineering, Assistant)
+
+Room 73 (Room-73)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Software Engineering, Artificial Intelligence
+  Batches: 20, 22
+  Faculty: NONE ASSIGNED
+
+Room 74 (Room-74)
+  Capacity: 32 | Occupied: 32 | Empty: 0
+  Domains: Business Analytics
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 75 (Room-75)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Computer Science, Artificial Intelligence
+  Batches: 21, 22
+  Faculty: NONE ASSIGNED
+
+Room 76 (Room-76)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 23
+  Faculty: Prof_EL_48 (Electrical Engineering, Primary), Prof_EL_43 (Electrical Engineering, Assistant)
+
+Room 77 (Room-77)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Electrical Engineering, Artificial Intelligence
+  Batches: 20, 23
+  Faculty: Prof_EL_44 (Electrical Engineering, Primary), Prof_AR_14 (Artificial Intelligence, Primary), Prof_EL_42 (Electrical Engineering, Assistant)
+
+Room 78 (Room-78)
+  Capacity: 35 | Occupied: 35 | Empty: 0
+  Domains: Computer Science
+  Batches: 19
+  Faculty: Prof_CO_10 (Computer Science, Primary), Prof_CO_06 (Computer Science, Assistant)
+
+Room 79 (Room-79)
+  Capacity: 33 | Occupied: 33 | Empty: 0
+  Domains: Electrical Engineering
+  Batches: 20
+  Faculty: NONE ASSIGNED
+
+Room 80 (Room-80)
+  Capacity: 25 | Occupied: 25 | Empty: 0
+  Domains: Software Engineering, Computer Science
+  Batches: 19, 23
+  Faculty: NONE ASSIGNED
+
+================================================================================
+END OF REPORT
+================================================================================
