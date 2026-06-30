@@ -189,6 +189,6 @@ git push -u origin main
 
 | Student ID | Name |
 |------------|------|
-| f240506    | — |
-| f240549    | — |
+| f240506    | Tayyab Shahbaz |
+| f240549    | Ahmed Abeer |
 "# AL2002-AI-Project" 
